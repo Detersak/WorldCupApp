@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fifa_red">#ED1C24</color>
+    <color name="fifa_green">#006847</color>
+    <color name="fifa_blue">#002868</color>
+    <color name="fifa_gold">#FFD700</color>
+    <color name="background_light">#F5F5F5</color>
+    <color name="background_dark">#121212</color>
+    <color name="surface_white">#FFFFFF</color>
+
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+    <color name="text_on_color">#FFFFFF</color>
+</resources>

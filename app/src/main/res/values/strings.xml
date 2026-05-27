@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">World Cup 2026 Tracker</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_stadiums">Stadiums</string>
+    <string name="nav_players">Players</string>
+    <string name="nav_teams">Teams</string>
+    <string name="nav_schedules">Schedules</string>
+    <string name="nav_standings">Standings</string>
+
+    <string name="title_stadiums">Host Venues</string>
+    <string name="label_capacity">Capacity:</string>
+    <string name="label_location">Location:</string>
+    <string name="desc_stadium">Information about the official 2026 World Cup stadiums across USA, Mexico, and Canada.</string>
+
+    <string name="title_national_teams">National Teams</string>
+    <string name="title_top_players">Top Players</string>
+    <string name="label_group">Group</string>
+    <string name="label_position">Position</string>
+    <string name="label_goals">Goals</string>
+
+    <string name="title_match_schedules">Match Schedules</string>
+    <string name="label_local_time">Local Time</string>
+    <string name="label_kick_off">Kick-off</string>
+    <string name="status_live">LIVE</string>
+    <string name="status_finished">Full Time</string>
+    <string name="status_upcoming">Upcoming</string>
+
+    <string name="splash_welcome">Welcome to the 2026 World Cup</string>
+    <string name="loading_data">Loading tournament data…</string>
+    <string name="error_connection">Could not update scores. Check your internet.</string>
+
+    <string name="acc_team_logo">Team Logo</string>
+    <string name="acc_stadium_image">Stadium Image</string>
+</resources>
