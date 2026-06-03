@@ -9,4 +9,6 @@ class select_lang_activity : AppCompatActivity() {
         setContentView(R.layout.activity_select_lang)
 
     }
+
+
 }
